@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Bierdeckel-Flip | Hopfentreff</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="Bierdeckel-Flip" />
+<meta property="og:locale" content="de_DE" />
+<meta name="description" content="Bier rein. Glücklich sein." />
+<meta property="og:description" content="Bier rein. Glücklich sein." />
+<link rel="canonical" href="http://localhost:4000/bierdeckel/" />
+<meta property="og:url" content="http://localhost:4000/bierdeckel/" />
+<meta property="og:site_name" content="Hopfentreff" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="Bierdeckel-Flip" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"Bier rein. Glücklich sein.","headline":"Bierdeckel-Flip","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/images/logo.png"}},"url":"http://localhost:4000/bierdeckel/"}</script>
+<!-- End Jekyll SEO tag -->
+
+  <link type="application/atom+xml" rel="alternate" href="http://localhost:4000/atom.xml" title="Hopfentreff" />
+  <link rel="icon" href="/images/logo.png">
+  <link rel="preload" href="/assets/fonts/fraunces-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" title="Hopfentreff"><img src="/images/logo.png" alt="Hopfentreff"></a>
+    <nav class="nav" aria-label="Hauptnavigation"><a href="/">Dahoam</a><a href="/hopfentreffen/">Treffen</a><a href="/karte/">Karte</a><a href="/hopfenstrudl/">Strudl</a><a href="/about/">Über uns</a><a href="/game/">Spiel</a></nav>
+  </div>
+</header>
+
+  <main id="main">
+    <link rel="stylesheet" href="/assets/css/bierdeckel.css" />
+
+<section class="wrap section">
+  <h1 class="sr-only">Bierdeckel-Flip</h1>
+  <div id="bd-box" data-logo="/images/logo.png">
+    <canvas id="bd-canvas" width="800" height="400" aria-label="Spielfeld von Bierdeckel-Flip"></canvas>
+    <div id="bd-ui">
+      <div id="bd-attempts-pill" class="bd-pill">
+        <span class="bd-lab">Versuche</span>
+        <span id="bd-attempts"></span>
+      </div>
+      <div id="bd-dolde-pill" class="bd-pill">
+        <svg class="bd-dolde-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C18 6 20 14 12 22 4 14 6 6 12 2z" fill="#8FB36A" stroke="#4F6B3A" stroke-width="1.6" stroke-linejoin="round" /><path d="M7 9q5 3 10 0M6.5 13q5.5 3.5 11 0M8 17q4 3 8 0" fill="none" stroke="#4F6B3A" stroke-width="1.3" stroke-linecap="round" /></svg>
+        <span><span class="bd-lab" style="display:block">Grüne Dolde</span><span class="bd-dolde-title">Hopfengenuss gratis</span></span>
+      </div>
+      <div id="bd-meter" class="bd-meter" hidden="">
+        <div class="bd-meter-top bd-lab"><span id="bd-meter-label">Kraft</span><span>Tippen zum Flippen</span></div>
+        <div id="bd-bar" class="bd-bar"><div id="bd-fill" class="bd-fill"></div><div id="bd-zones" class="bd-zones"></div><div id="bd-marker" class="bd-marker"></div></div>
+      </div>
+      <div id="bd-card">
+        <h2 id="bd-card-title">Bierdeckel-Flip</h2>
+        <p id="bd-card-text"></p>
+        <button id="bd-card-btn" class="btn btn--amber" type="button">Start</button>
+      </div>
+    </div>
+  </div>
+  <p class="bd-hint">Leertaste oder Tippen zum Flippen</p>
+</section>
+
+<script src="/assets/js/bierdeckel.js"></script>
+
+
+  </main>
+  <footer class="site-footer">
+  <div class="wrap">
+    <span class="footer-brand">Hopfentreff</span>
+    <span>© 2026 Hopfentreff · Kartendaten © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
